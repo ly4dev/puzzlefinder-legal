@@ -1,6 +1,6 @@
 # Privacy Policy for PuzzleFinder
 
-**Last updated:** January 2026
+**Last updated:** Decembre 2026
 
 ## Overview
 
@@ -17,6 +17,8 @@ PuzzleFinder operates **100% offline**. All processing happens locally on your d
 - 🔒 No data is sent to any server or cloud service
 - 📊 No analytics or tracking is implemented
 
+To help improve the app, PuzzleFinder collects limited, anonymous usage analytics via Firebase Analytics (Google), specifically voluntary in-app survey responses and support link clicks. No personally identifiable information (name, email, photos) is collected.
+
 ## Permissions
 
 The app requires the following permissions:
@@ -30,12 +32,15 @@ These permissions are used **exclusively** for the app's core functionality and 
 
 ## Third-Party Services
 
-PuzzleFinder does **not** use any third-party services that collect data:
+PuzzleFinder uses the following third-party service:
 
-- ❌ No analytics (Google Analytics, Firebase, etc.)
-- ❌ No advertising
-- ❌ No crash reporting services
-- ❌ No social media integrations
+Firebase Analytics (Google) – Used solely to collect anonymous, aggregated statistics (such as voluntary survey responses). You can review Google's Privacy Policy here: https://policies.google.com/privacy
+
+PuzzleFinder does not use:
+
+❌ No advertising SDKs
+❌ No social media trackers
+❌ No sale or sharing of personal data
 
 ## Data Storage
 
